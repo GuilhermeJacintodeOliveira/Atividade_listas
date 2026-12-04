@@ -1,32 +1,12 @@
-# Exercício 3 - Descobrir a palavra com mais caracteres
-
+#Questao 3 lista
 palavras = []
 
-print("Digite palavras. Quando quiser parar, digite 'fim'.")
+for i in range(5):
+    palavra = input(f"Digite a {i+1} palavra: ")
+    palavras.append(palavra)
 
-while True:
-    palavra = input("Palavra: ").strip()
+maior_palavra = max(palavras, key=len)
 
-    if palavra.lower() == "fim":
-        break
-
-    if palavra == "":
-        print("Você não digitou nada, tente de novo.")
-        continue
-
-    palavras.append(palavra)
-
-if len(palavras) == 0:
-    print("Nenhuma palavra foi digitada.")
-else:
-    maior_palavra = palavras[0]
-
-    # Compara o tamanho de cada palavra com a maior encontrada até agora
-    for palavra in palavras:
-        if len(palavra) > len(maior_palavra):
-            maior_palavra = palavra
-
-    print()
-    print("Palavras digitadas:", palavras)
-    print("A maior palavra é:", maior_palavra)
-    print("Ela tem", len(maior_palavra), "caracteres.")
+print("\nLista de palavras:", palavras)
+print("Palavra com mais caracteres:", maior_palavra)
+print("Quantidade de caracteres:", len(maior_palavra))
