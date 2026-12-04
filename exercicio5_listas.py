@@ -1,30 +1,15 @@
-# Exercício 5 - Rifa da formatura
-
+#Questao 5 lista
 import random
 
-participantes = []
+compradores = []
+quantidade = int(input("\nQuantas pessoas compraram a rifa? "))
 
-print("=== Rifa da Formatura ===")
-print("Digite o nome de quem comprou a rifa.")
-print("Quando terminar, digite 'fim'.")
+while quantidade <= 0:
+    quantidade = int(input("Informe uma quantidade maior que zero: "))
 
-while True:
-    nome = input("Nome: ").strip()
+for i in range(quantidade):
+    nome = input(f"Digite o nome da pessoa {i+1}: ")
+    compradores.append(nome)
 
-    if nome.lower() == "fim":
-        break
-
-    if nome == "":
-        print("Você não digitou nada, tente de novo.")
-        continue
-
-    participantes.append(nome)
-
-if len(participantes) == 0:
-    print("Ninguém comprou a rifa, então não há sorteio.")
-else:
-    ganhador = random.choice(participantes)
-
-    print()
-    print("Total de participantes:", len(participantes))
-    print("O ganhador da rifa é:", ganhador)
+ganhador = random.choice(compradores)
+print("O ganhador do premio e:", ganhador)
