@@ -1,11 +1,17 @@
-# Exercício 2 - Combinar duas listas em uma só
+#Questao 2 lista
+lista1 = []
+lista2 = []
 
-lista1 = [1, 2, 3, 4, 5]
-lista2 = [6, 7, 8, 9, 10]
+for i in range(5):
+    numero = int(input(f"Digite o {i+1} numero da primeira lista: "))
+    lista1.append(numero)
 
-# O operador + junta as duas listas, uma depois da outra
-lista_unificada = lista1 + lista2
+for i in range(5):
+    numero = int(input(f"Digite o {i+1} numero da segunda lista: "))
+    lista2.append(numero)
 
-print("Primeira lista:", lista1)
+lista_junta = lista1 + lista2
+
+print("\nPrimeira lista:", lista1)
 print("Segunda lista:", lista2)
-print("Lista unificada:", lista_unificada)
+print("Lista unificada:", lista_junta)
