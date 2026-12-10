@@ -1,5 +1,4 @@
-
-#Questao 1 funcao
+#Questao 1 funcoes
 def calculo_area_circulo():
     r = float(input("insira o raio:"))
     return(3.14 *(r**2))
